@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 5</title>
+</head>
+<body>
+
+<script>
+
+try {
+    let x = null;
+    x.nombre;
+} catch (e) {
+    if (e instanceof TypeError) {
+        console.log("Es un TypeError");
+    } else {
+        console.log("Otro tipo de error");
+    }
+}
+
+</script>
+
+</body>
+</html>
