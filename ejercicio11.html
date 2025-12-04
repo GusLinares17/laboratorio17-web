@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 11</title>
+</head>
+<body>
+
+<script>
+
+function cargarMensaje() {
+    return new Promise(resolve => {
+        setTimeout(() => {
+            resolve("Mensaje cargado");
+        }, 1000);
+    });
+}
+
+cargarMensaje().then(mensaje => {
+    console.log(mensaje);
+});
+
+</script>
+
+</body>
+</html>
