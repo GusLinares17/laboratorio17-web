@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 18</title>
+</head>
+<body>
+
+<script>
+
+function procesarNumero(num) {
+    return new Promise(resolve => {
+        const tiempo = Math.floor(Math.random() * (1500 - 500 + 1)) + 500;
+        setTimeout(() => {
+            console.log("Procesando " + num + "...");
+            resolve();
+        }, tiempo);
+    });
+}
+
+async function procesarLista(lista) {
+    const tareas = lista.map(num => procesarNumero(num));
+    await Promise.all(tareas);
+    console.log("Proceso completado");
+}
+
+procesarLista([1, 2, 3, 4]);
+
+</script>
+
+</body>
+</html>
