@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7</title>
+</head>
+<body>
+
+<script>
+
+function cargarMensaje(callback) {
+    setTimeout(() => {
+        callback("Mensaje cargado");
+    }, 1000);
+}
+
+cargarMensaje((mensaje) => {
+    console.log(mensaje);
+});
+
+</script>
+
+</body>
+</html>
