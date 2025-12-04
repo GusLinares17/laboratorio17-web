@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 15</title>
+</head>
+<body>
+
+<script>
+
+function cargarMensaje() {
+    return new Promise(resolve => {
+        setTimeout(() => {
+            resolve("Mensaje cargado");
+        }, 1000);
+    });
+}
+
+async function ejecutar() {
+    const mensaje = await cargarMensaje();
+    console.log(mensaje);
+}
+
+ejecutar();
+
+</script>
+
+</body>
+</html>

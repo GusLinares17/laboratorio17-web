@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 14</title>
+</head>
+<body>
+
+<script>
+
+function procesarLista(lista) {
+    return new Promise(resolve => {
+        let pendientes = lista.length;
+
+        lista.forEach(num => {
+            const tiempo = Math.floor(Math.random() * (1500 - 500 + 1)) + 500;
+
+            setTimeout(() => {
+                console.log("Procesando " + num + "...");
+                pendientes--;
+
+                if (pendientes === 0) {
+                    resolve("Proceso completado");
+                }
+            }, tiempo);
+        });
+    });
+}
+
+procesarLista([1, 2, 3, 4]).then(mensaje => {
+    console.log(mensaje);
+});
+
+</script>
+
+</body>
+</html>
